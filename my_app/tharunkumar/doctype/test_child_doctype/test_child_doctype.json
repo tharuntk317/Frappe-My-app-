@@ -1,0 +1,42 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "E-.#####",
+ "creation": "2025-08-07 16:35:17.079244",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "mother_age",
+  "father_age"
+ ],
+ "fields": [
+  {
+   "fieldname": "mother_age",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Mother Age"
+  },
+  {
+   "fieldname": "father_age",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Father Age"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2025-08-07 16:43:03.659092",
+ "modified_by": "Administrator",
+ "module": "Tharunkumar",
+ "name": "Test Child Doctype",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

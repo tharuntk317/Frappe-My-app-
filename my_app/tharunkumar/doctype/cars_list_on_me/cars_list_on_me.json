@@ -1,0 +1,101 @@
+{
+ "actions": [],
+ "allow_auto_repeat": 1,
+ "autoname": "autoincrement",
+ "creation": "2025-07-26 12:26:42.519294",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "brand_name",
+  "car_years",
+  "mkhr",
+  "column_break_sfno",
+  "car_available_or_not",
+  "car_series",
+  "price",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "fieldname": "brand_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Brand Name"
+  },
+  {
+   "fieldname": "car_years",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Car Years"
+  },
+  {
+   "fieldname": "mkhr",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "MK/hr"
+  },
+  {
+   "fieldname": "column_break_sfno",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "car_available_or_not",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Car Available Or Not",
+   "options": "Available\nUnavailable"
+  },
+  {
+   "fieldname": "car_series",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Car Series"
+  },
+  {
+   "fieldname": "price",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Price"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Cars List On Me",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2025-08-21 15:42:26.495228",
+ "modified_by": "Administrator",
+ "module": "Tharunkumar",
+ "name": "Cars List On Me",
+ "naming_rule": "Autoincrement",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "show_title_field_in_link": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "brand_name"
+}
